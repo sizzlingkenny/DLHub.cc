@@ -53,8 +53,8 @@ DLHub splits each file across several connections and writes progress to disk as
 
 | Platform | File | Size |
 |---|---|---:|
-| 🖥 Windows | [DLHubDownloader.exe](https://github.com/sizzlingkenny/DLHub.cc/releases/latest/download/DLHubDownloader.exe) | 169 MB |
-| 🪟 Windows portable | [DLHubDownloaderWindows.zip](https://github.com/sizzlingkenny/DLHub.cc/releases/latest/download/DLHubDownloaderWindows.zip) | 67.8 MB |
+| 🖥 Windows | [DLHubDownloader.exe](https://github.com/sizzlingkenny/DLHub.cc/releases/latest/download/DLHubDownloader.exe) | 73.7 MB |
+| 🪟 Windows portable | [DLHubDownloaderWindows.zip](https://github.com/sizzlingkenny/DLHub.cc/releases/latest/download/DLHubDownloaderWindows.zip) | 68.2 MB |
 | 📱 Android | [DLHubDownloaderAndroid.apk](https://github.com/sizzlingkenny/DLHub.cc/releases/latest/download/DLHubDownloaderAndroid.apk) | 6.24 MB |
 
 ### Requirements
@@ -74,10 +74,13 @@ You don't have to take our word for it. Check what you downloaded against these 
 
 ```
 DLHubDownloader.exe
-f582105ca7cb9a50d000fd3c0fbbd082ed7a404f5e899095f96872c32a56be23
+01ac19546a8aeb0bbb5eb4e26fed6fee83ebc578a81c6cd8cdffb5543229e194
 
 DLHubDownloaderAndroid.apk
 78a2eb454de2aeab170eb7448abd1dd65a6be6a6c2a5e0926436242bd3df27b7
+
+DLHubDownloaderWindows.zip
+e90e2fe24c5193423fa4afe7d2d537c0281a249157c231ad188c06daa5616b66
 ```
 
 **How to check**
