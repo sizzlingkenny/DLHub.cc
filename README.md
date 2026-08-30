@@ -4,21 +4,19 @@
   <img src="screenshots/logo.png" alt="DLHub.cc Logo" width="180">
 </a>
 
-# DLHub.cc Apps
+# DLHub Downloader
 
-Official Windows and Android applications for **DLHub.cc**
+**A free download manager for Windows and Android**
 
-Search • Discover • Download
+Resumes broken downloads · Works on slow connections · No account, no ads in the app
 
 <p>
 
-<!-- DIRECT DOWNLOAD LINKS -->
-
-<a href="https://github.com/sizzlingkenny/DLHub.cc/releases/download/v1.0.0/DLHubDownloader.exe">
+<a href="https://github.com/sizzlingkenny/DLHub.cc/releases/latest/download/DLHubDownloader.exe">
 <img src="https://img.shields.io/badge/⬇_Download-Windows-success?style=for-the-badge">
 </a>
 
-<a href="https://github.com/sizzlingkenny/DLHub.cc/releases/download/v1.0.0/DLHubDownloaderAndroid.apk">
+<a href="https://github.com/sizzlingkenny/DLHub.cc/releases/latest/download/DLHubDownloaderAndroid.apk">
 <img src="https://img.shields.io/badge/⬇_Download-Android-green?style=for-the-badge">
 </a>
 
@@ -29,53 +27,84 @@ Search • Discover • Download
 </p>
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Android-blue)
-![HTTPS](https://img.shields.io/badge/Secure-HTTPS-success)
+![Price](https://img.shields.io/badge/Price-Free-success)
 ![Status](https://img.shields.io/badge/Maintained-Yes-brightgreen)
 
 </div>
 
 ---
 
-# 🚀 About
+## What it does
 
-DLHub.cc is a fast search and download platform for Windows, Android, and iOS applications.
+Your browser opens one connection per file and keeps almost nothing when that connection dies. Lose Wi-Fi at 90% and you start again from zero.
 
-Millions of indexed files are available through an easy-to-use interface designed for both desktop and mobile users.
+DLHub splits each file across several connections and writes progress to disk as it goes. A dropped connection, a sleeping laptop or a full restart costs you seconds instead of the whole transfer. On a large file over an unstable line, that is often the difference between finishing and never finishing.
 
----
-
-# ✨ Why DLHub?
-
-- 🔍 Powerful search engine
-- ⚡ Fast and lightweight
-- 📱 Android application
-- 🖥 Windows desktop application
-- 🔒 Secure HTTPS connection
-- 📂 Millions of indexed files
-- 🔄 Regular updates
-- 🆓 Free to use
+- **Resume broken downloads** — continues from the last completed segment, not from the start
+- **Several connections at once** — faster than a browser on the same line
+- **A queue that survives reboots**
+- **No size limit and no speed throttling**
+- **No account, no email, no subscription**
+- **No advertising on the download or progress screens**
 
 ---
 
-# 📱 Android App
+## Download
 
-The official Android application lets you browse and search DLHub.cc directly from your phone.
-
-## Features
-
-- Fast search
-- Lightweight APK
-- Clean interface
-- Quick downloads
-- Secure connection
-- Easy installation
+| Platform | File | Size |
+|---|---|---:|
+| 🖥 Windows | [DLHubDownloader.exe](https://github.com/sizzlingkenny/DLHub.cc/releases/latest/download/DLHubDownloader.exe) | 169 MB |
+| 🪟 Windows portable | [DLHubDownloaderWindows.zip](https://github.com/sizzlingkenny/DLHub.cc/releases/latest/download/DLHubDownloaderWindows.zip) | 67.8 MB |
+| 📱 Android | [DLHubDownloaderAndroid.apk](https://github.com/sizzlingkenny/DLHub.cc/releases/latest/download/DLHubDownloaderAndroid.apk) | 6.24 MB |
 
 ### Requirements
 
-- Android 7.0+
-- Internet connection
+- **Windows** — Windows 10 or 11, 64-bit. No separate runtime to install.
+- **Android** — Android 6.0 (Marshmallow) or newer, ARM or ARM64.
 
-## Installation Guide
+---
+
+## Verify your download
+
+DLHub is **not code-signed**, so Windows shows an "Unknown publisher" warning. That warning is about the absence of a certificate, not about anything detected in the file — but you should treat any unsigned installer with appropriate caution, from us or anyone else.
+
+You don't have to take our word for it. Check what you downloaded against these hashes before running it.
+
+**SHA-256**
+
+```
+DLHubDownloader.exe
+f582105ca7cb9a50d000fd3c0fbbd082ed7a404f5e899095f96872c32a56be23
+
+DLHubDownloaderAndroid.apk
+78a2eb454de2aeab170eb7448abd1dd65a6be6a6c2a5e0926436242bd3df27b7
+```
+
+**How to check**
+
+```powershell
+# Windows (PowerShell, in your Downloads folder)
+Get-FileHash .\DLHubDownloader.exe
+```
+
+```bash
+# Android / Linux / macOS
+sha256sum DLHubDownloaderAndroid.apk
+```
+
+If a hash does not match, the file did not come from us. Delete it and download again from a link on this page.
+
+---
+
+## Android install guide
+
+Android warns about any app installed outside the Play Store. That is expected here and is not a sign anything is wrong.
+
+1. Download the APK
+2. Open it from your browser or Downloads folder
+3. If Android says *"your phone is not allowed to install unknown apps from this source"* → **Settings → Allow from this source**
+4. If Play Protect says *"blocked this app"* → **More details → Install anyway**
+5. Wait for it to finish, then tap **Open**
 
 <p align="center">
 <img src="screenshots/dlhubapk1.jpeg" width="230">
@@ -87,27 +116,12 @@ The official Android application lets you browse and search DLHub.cc directly fr
 <img src="screenshots/dlhubapk4.jpeg" width="230">
 </p>
 
+> **Why isn't it on Google Play?**
+> Google Play does not accept general-purpose download managers of this kind, so the APK is distributed directly. You only need to allow unknown sources once.
+
 ---
 
-# 🖥 Windows App
-
-The Windows desktop application provides quick access to DLHub.cc directly from your PC.
-
-## Features
-
-- Fast desktop search
-- Lightweight application
-- Modern interface
-- Quick downloads
-- Simple installation
-- Optimized for Windows
-
-### Requirements
-
-- Windows 10 / Windows 11
-- Internet connection
-
-## Installation Guide
+## Windows app
 
 <p align="center">
 <img src="screenshots/dlhub1.png" width="430">
@@ -121,61 +135,52 @@ The Windows desktop application provides quick access to DLHub.cc directly from 
 
 ---
 
-# 📦 Current Release
+## Frequently asked
 
-**Latest Version:** **v1.0.0**
+**Is it free?**
+Yes. No paid tier, no trial limit, no account, no email address.
 
-| Download | Size |
-|----------|-----:|
-| 🖥 [Windows Installer (.exe)](https://github.com/sizzlingkenny/DLHub.cc/releases/download/v1.0.0/DLHubDownloader.exe) | 169 MB |
-| 🪟 [Windows Portable (.zip)](https://github.com/sizzlingkenny/DLHub.cc/releases/download/v1.0.0/DLHubDownloaderWindows.zip) | 67.8 MB |
-| 📱 [Android APK](https://github.com/sizzlingkenny/DLHub.cc/releases/download/v1.0.0/DLHubDownloaderAndroid.apk) | 6.24 MB |
+**Does it limit download speed?**
+No. It uses as much of your available bandwidth as the source will give it.
 
----
+**Why is the Windows download so large?**
+It bundles everything it needs, so there is nothing to install separately. The Android build is 6 MB because Android already provides most of that.
 
-# 🌐 Official Links
+**What data does the app send?**
+Anonymous usage and health information so we can see whether downloads are succeeding: platform, OS version, app version, country, and counts of download attempts and successes. It does not collect your name, email, contacts, messages, or the contents of any file you download.
 
-**Website**
-
-https://dlhub.cc
-
-**GitHub Repository**
-
-https://github.com/sizzlingkenny/DLHub.cc
+**What permissions does it need?**
+Storage, to write your files. Network, to transfer them. On Android, notifications so background progress can be shown. Nothing else.
 
 ---
 
-# 🛡 Security
+## Where to download from
 
-For your safety, download DLHub.cc applications **only** from:
+Only these two places:
 
-- https://dlhub.cc
-- https://github.com/sizzlingkenny/DLHub.cc
+- **https://dlhub.cc**
+- **https://github.com/sizzlingkenny/DLHub.cc/releases**
 
----
-
-# 🐞 Support
-
-Found a bug or have a feature request?
-
-Open an Issue in this repository and we'll investigate it.
+Copies hosted anywhere else are not ours and we cannot vouch for them.
 
 ---
 
-# 📄 License
+## Support
 
-Copyright © DLHub.cc
+Found a bug or have a feature request? [Open an issue](https://github.com/sizzlingkenny/DLHub.cc/issues) and we'll look into it.
 
-All rights reserved.
+---
+
+## License
+
+Copyright © DLHub.cc — All rights reserved.
+
+DLHub is a download manager. It does not host, index or supply any media.
 
 ---
 
 <div align="center">
 
-## DLHub.cc
-
-### Search • Discover • Download
-
-Made with ❤️ for Windows & Android users.
+**[dlhub.cc](https://dlhub.cc)**
 
 </div>
